@@ -23,4 +23,5 @@ public class Problem1 {
 
         System.out.println(maxSum);
     }
+    return 0;
 }
